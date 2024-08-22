@@ -75,7 +75,7 @@ Returns the information about the current user that is logged in.
         "email": "john.smith@gmail.com",
         "username": "johnsmith",
         "profileImageUrl": "",
-        "createdAt": "2021-11-19 20:39:36", _may not need timestamps_
+        "createdAt": "2021-11-19 20:39:36",
         "updatedAt": "2021-11-19 20:39:36"
       }
     }
@@ -258,3 +258,220 @@ user's information.
       }
     }
     ```
+## Collection
+
+### Get all Collections owned by the Current User
+Returns all the collections created by the current user
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/collections
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json 
+     {
+       "Collections": [
+         {
+           "id": 1,
+           "userId": 1,
+           "name": "First Collection",
+           "description": "Places I want to visit",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+         }, 
+         {
+           "id": 2,
+           "userId": 1,
+           "name": "Dream Trip",
+           "description": "",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+         }, 
+         {
+           "id": 3,
+           "userId": 2,
+           "name": "South America Trip",
+           "description": "April 2025 Trip",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+         }, 
+       ]
+     }
+    ```
+
+
+### Get details of a Collection from an id
+Returns the details of a collection specified by its id.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/collections/:collectionId
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json 
+     {
+       "id": 1,
+       "userId": 1,
+       "name": "First Collection",
+       "description": "Places I want to visit",
+       "createdAt": "2024-10-20 14:25:36",
+       "updatedAt": "2024-10-20 14:25:36",
+       "Locations": [
+         {
+           "id": 1,
+           "name": "Zion National Park",
+           "lat": 84.4444,
+           "lng": 5.4444,
+           "continent": "North America",
+           "region/state": "Utah"
+           "city": "",
+           "country": "US",
+         },
+         {
+           "id": 2,
+           "name": "Paris",
+           "lat": 70.4444,
+           "lng": 3.4444,
+           "continent": "France",
+           "region/state": ""
+           "city": "Paris",
+           "country": "US",
+         }
+       ]  
+     }
+    ```
+
+### Create a Collection
+Creates and returns a new collection 
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/collections
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json 
+   {
+     "name": "New Travel Collection",
+     "description": "Places I want to visit"
+   }
+  ```
+
+- Successful Response
+  - Status Code: 201
+  - Body:
+  ```json 
+   {
+     "id": 4,
+     "userId": 2,
+     "name": "New Travel Collection",
+     "description": "Places I want to visit",
+     "createdAt": "2024-10-20 14:25:36",
+     "updatedAt": "2024-10-20 14:25:36"
+   }
+  ```
+
+
+### Edit a Collection
+Updates and returns an existing collection 
+
+- Require Authentication: true
+- Request
+
+  - Method: PUT
+  - URL: /api/collections/:collectionId
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json 
+   {
+     "name": "New Travel Collection",
+     "description": "Places I want to visit"
+   }
+  ```
+
+- Successful Response
+  - Status Code: 201
+  - Body:
+  ```json 
+   {
+     "id": 4,
+     "userId": 2,
+     "name": "New Travel Collection",
+     "description": "Places I want to visit",
+     "createdAt": "2024-08-20 14:25:36",
+     "updatedAt": "2024-08-20 14:25:36"
+   } 
+  ```
+
+### Delete a Collection
+Deletes an existing collection.
+
+- Require Authentication: true
+- Require proper authorization: collection must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/collections/:collectionId
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+- Error response: Couldn't find a album with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "collection couldn't be found"
+    }
+    ```
+
+## Locations
+### Get all Locations Saved by a User
+
+
+### Get all Locations for a Collection by Collection id
+
+
+### Returns the details of a collection specified by its id.
+
+
+### Add a Location to a Collection 
+
