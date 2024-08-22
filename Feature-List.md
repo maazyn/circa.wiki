@@ -9,7 +9,7 @@ Circa is a website that organizes geographical markers and other data into three
 * Users can sign up, log in, log out, and update & delete their account
 * Users can use a demo log in if they decide not to create an account
 * Users cannot use certain features without logging in such as creating collections.
-* Logged in users are directed to their profile page, where they can see their profile information, place collections and history
+* Logged in users are directed to their profile page, where they can see their profile information, collections and history
 * Logged out users are directed to the homepage.
 
 ## 2. Circa Location Management (Saved Locations)
