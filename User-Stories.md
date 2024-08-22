@@ -4,13 +4,13 @@
 ## Users
 ### Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-- When I'm on the /signup page:
-  - I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-  - I would like the website to log me in upon successful completion of the sign-up form.
-    - So that I can seamlessly access the site's functionality
-- When I enter invalid data on the sign-up form:
-  - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    - So that I can try again without needing to refill forms I entered valid data into.
+* When I'm on the /signup page:
+  * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+  * I would like the website to log me in upon successful completion of the sign-up form.
+    * So that I can seamlessly access the site's functionality
+* When I enter invalid data on the sign-up form:
+  * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Log in
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
@@ -34,3 +34,27 @@ As a logged in user, I want to log out via an easy to find log out button on the
   * I can log out of my account and be redirected to a page displaying recent FauxTweets.
     * So that I can easily log out to keep my information secure.
 
+## Profile Page
+### /:username
+(if signed in user)
+* Shows profile picture, username, and collections.
+
+### /:username/history
+* Shows all places visited with deleting, sorting and filtering capabilities.
+
+### /:username/saved
+* Shows all saved places with deleting, sorting and filtering capabilities.
+
+
+## Local Page
+### 
+
+## Global Page
+### 
+
+## Sky Page
+### 
+
+## Collections
+### /collections/:collectionId
+* Shows places saved to a collection with adding, deleting, sorting and filtering capabilities.
