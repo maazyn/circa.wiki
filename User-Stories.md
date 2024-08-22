@@ -63,6 +63,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 ## Recommendations
 As a logged-in user, I want to receive recommendations based on my saved locations, favorites and preferences. 
+
 In Local and Global modes:
 * I can receive suggestions for places to visit based on my history and favorite locations.
 
