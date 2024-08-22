@@ -31,30 +31,41 @@ As an unregistered and unauthorized user, I would like an easy to find and clear
 ### Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 * While on any page of the site:
-  * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-    * So that I can easily log out to keep my information secure.
+  * I can log out of my account and be redirected to a page displaying recent 
 
 ## Profile Page
-### /:username
+### /profile/:username
 (if signed in user)
-* Shows profile picture, username, and collections.
+* Shows profile picture, username, and two sections: recently updated collection previews and recently saved locations.
 
-### /:username/history
-* Shows all places visited with deleting, sorting and filtering capabilities.
-
-### /:username/saved
+### /profile/:username/saved
 * Shows all saved places with deleting, sorting and filtering capabilities.
+  * I can sort by recency, location, or scope (Local, Global, Sky)
+  * I can filter by date or favorited locations
 
+### /profile/:username/history
+* Shows all places visited with deleting, sorting and filtering capabilities.
+  * I can sort and filter by recency, location, or scope (Local, Global, Sky)
+  * I can filter by date or favorited locations
 
-## Local Page
-### 
-
-## Global Page
-### 
-
-## Sky Page
-### 
+### /profile/:username/settings
+* Shows all available application settings
 
 ## Collections
+### /collections
+* Shows all collections
+  * I can sort by recency and search for a title
+
 ### /collections/:collectionId
-* Shows places saved to a collection with adding, deleting, sorting and filtering capabilities.
+* Shows details for a collection
+  * I can create, edit or delete collections
+  * I can sort and filter by recency, continent, country or scope (Local, Global, Sky)
+
+## Recommendations
+As a logged-in user, I want to receive recommendations based on my saved locations, favorites and preferences. 
+In Local and Global modes:
+* I can receive suggestions for places to visit based on my history and favorite locations.
+
+In Sky mode:
+* I can receive recommendations for ideal stargazing times and locations.
+
