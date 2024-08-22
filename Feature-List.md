@@ -24,11 +24,11 @@ Circa is a website that organizes geographical markers and other data into three
 * Users can create, read, update, and delete preferred sky conditions to receive time and location recommendations 
 * Location based Sky (Star gazing) conditions data (transparency, seeing, cover, darkness, etc.) pulled using API.
 
-## 5. Search
-* Users can search for a location and UI supports saving, adding to a collection, favoriting or marking as visited
-
-## 6. Map Integration
+## 5. Map Integration
 * Users access features primarily using an interactive map integrated from Google Maps 
+
+## 6. Search
+* Users can search for a location and UI supports saving, adding to a collection, favoriting or marking as visited
 
 # XVP List
 Enhancement features planned for the complete application
