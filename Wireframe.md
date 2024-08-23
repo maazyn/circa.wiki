@@ -1,5 +1,5 @@
 # Landing Page/Local or Global
-<img width="923" alt="Screenshot 2024-08-23 at 12 19 58 AM" src="https://github.com/user-attachments/assets/3bf47bcd-2ca3-4d31-903f-41ad6d72d521">
+<img width="926" alt="Screenshot 2024-08-23 at 12 27 14 AM" src="https://github.com/user-attachments/assets/865e6c2c-0cc6-4c8c-bacf-903b641f71c2">
 
 # Landing Page/Sky Conditions
 <img width="889" alt="Screenshot 2024-08-23 at 12 20 22 AM" src="https://github.com/user-attachments/assets/468288e6-66b3-4ba3-bc4a-46d9e3035856">
