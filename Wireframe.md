@@ -14,7 +14,7 @@ Two sections–– Recently Saved Locations and Recently Updated Collections
 # History
 <img width="894" alt="Screenshot 2024-08-23 at 12 22 17 AM" src="https://github.com/user-attachments/assets/2f42abc9-c516-46a2-b4b7-5df4d5e1cde0">
 
-# Collection Details/Saved Locations (Same layout for either pages)
+# Collection Details/Saved Locations (Same layout as History for either page)
 <img width="894" alt="Screenshot 2024-08-23 at 12 22 17 AM" src="https://github.com/user-attachments/assets/2f42abc9-c516-46a2-b4b7-5df4d5e1cde0">
 
 # Settings (BONUS)
