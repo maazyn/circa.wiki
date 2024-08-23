@@ -1,8 +1,8 @@
 # Landing Page/Local
-<img width="922" alt="Screenshot 2024-08-23 at 12 30 08 AM" src="https://github.com/user-attachments/assets/0c4ae254-ba91-4f3d-bbd2-368505e10a05">
+<img width="924" alt="Screenshot 2024-08-23 at 12 37 54 AM" src="https://github.com/user-attachments/assets/6b413a67-3f66-43c6-ada2-10eda12fddee">
 
-# Landing Page/Local
-<img width="978" alt="Screenshot 2024-08-23 at 12 32 35 AM" src="https://github.com/user-attachments/assets/5ebc54bd-0dca-4e29-ad23-8f9625792b40">
+# Landing Page/Global
+<img width="923" alt="Screenshot 2024-08-23 at 12 19 58 AM" src="https://github.com/user-attachments/assets/c38622af-c579-4de8-a167-59f35e5c312c">
 
 # Landing Page/Sky Conditions
 <img width="889" alt="Screenshot 2024-08-23 at 12 20 22 AM" src="https://github.com/user-attachments/assets/468288e6-66b3-4ba3-bc4a-46d9e3035856">
