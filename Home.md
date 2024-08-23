@@ -3,7 +3,7 @@ Welcome to the circa wiki!
 # Circa Application
 
 ## Database Schema
-<img width="738" alt="Circa DB" src="https://github.com/user-attachments/assets/06487cae-cafa-46dc-b4a4-852990690084">
+<img width="720" alt="Circa DB" src="https://github.com/user-attachments/assets/0d785654-bb5b-48a8-8957-58ab70cf0da7">
 
 
 
