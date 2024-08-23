@@ -260,6 +260,301 @@ user's information.
       }
     }
     ```
+
+
+## Locations
+### Get all Locations Saved by a User
+Returns all locations saved by the current user
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/collections/locations
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+ ```json 
+     {
+       "Locations": [
+         {
+           "id": 1,
+           "title": "Zion National Park",
+           "userId": 1,
+           "googleId": "12dn39d",
+           "collectionId": 1,
+           "lat": 50.4444,
+           "lng": -50.4444,
+           "type": "national park",
+           "continent": "North America",
+           "country": "US",
+           "regionState": "Utah",
+           "city": "",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+           "visitedAt": "2024-05-20"
+         }, 
+         {
+           "id": 1,
+           "title": "Paris",
+           "userId": 1,
+           "googleId": "1a5n399z",
+           "collectionId": 1,
+           "lat": 50.4444,
+           "lng": -50.4444,
+           "type": "city",
+           "continent": "Europe",
+           "country": "France",
+           "regionState": "",
+           "city": "Paris",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+           "visitedAt": "2024-08-20"
+         }, 
+       ]
+     }
+    ```
+
+### Get all Locations for a Collection
+Returns all locations in a collection by collection id
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/collections/:collectionId/locations
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+ ```json 
+     {
+       "Locations": [
+         {
+           "id": 1,
+           "title": "Zion National Park",
+           "userId": 1,
+           "collectionId": 1,
+           "googleId": "12dn39d",
+           "lat": 50.4444,
+           "lng": -50.4444,
+           "type": "national park",
+           "continent": "North America",
+           "country": "US",
+           "regionState": "Utah",
+           "city": "",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+           "visitedAt": "2024-05-20"
+         }, 
+         {
+           "id": 1,
+           "title": "Paris",
+           "userId": 1,
+           "googleId": "1a5n399z",
+           "collectionId": 1,
+           "lat": 50.4444,
+           "lng": -50.4444,
+           "type": "city",
+           "continent": "Europe",
+           "country": "France",
+           "regionState": "",
+           "city": "Paris",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+           "visitedAt": "2024-08-20"
+         }, 
+       ]
+     }
+    ```
+
+### Returns the details of a location
+Returns details for a saved location by location id
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/locations/:locationId
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+ ```json 
+     {
+       "id": 1,
+       "title": "Zion National Park",
+       "userId": 1,
+       "collectionId": 1,
+       "googleId": "12dn39d",
+       "lat": 50.4444,
+       "lng": -50.4444,
+       "type": "national park",
+       "continent": "North America",
+       "country": "US",
+       "regionState": "Utah",
+       "city": "",
+       "createdAt": "2024-10-20 14:25:36",
+       "updatedAt": "2024-10-20 14:25:36"
+       "visitedAt": "2024-05-20"
+     }
+    ```
+
+### Create a Location
+Creates and returns a new location 
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/locations
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json 
+   {
+       "title": "Zion National Park",
+       "collectionId": 1,
+       "googleId": "12dn39d",
+       "lat": 50.4444,
+       "lng": -50.4444,
+       "type": "national park",
+       "continent": "North America",
+       "country": "US",
+       "regionState": "Utah",
+       "city": "",
+       "visitedAt": "2024-05-20"
+   }
+  ```
+
+- Successful Response
+  - Status Code: 201
+  - Body:
+  ```json 
+   {
+     "id": 1,
+     "title": "Zion National Park",
+     "userId": 1,
+     "collectionId": 1,
+     "googleId": "12dn39d",
+     "lat": 50.4444,
+     "lng": -50.4444,
+     "type": "national park",
+     "continent": "North America",
+     "country": "US",
+     "regionState": "Utah",
+     "city": "",
+     "createdAt": "2024-10-20 14:25:36",
+     "updatedAt": "2024-10-20 14:25:36"
+     "visitedAt": "2024-05-20"
+   }
+  ```
+
+### Edit a Location
+Creates and returns a new location 
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/locations
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json 
+   {
+       "title": "Zion National Park",
+       "collectionId": 1,
+       "googleId": "12dn39d",
+       "lat": 50.4444,
+       "lng": -50.4444,
+       "type": "national park",
+       "continent": "North America",
+       "country": "US",
+       "regionState": "Utah",
+       "city": "",
+       "visitedAt": "2024-05-25"
+   }
+  ```
+
+- Successful Response
+  - Status Code: 201
+  - Body:
+  ```json 
+   {
+     "id": 1,
+     "title": "Zion National Park",
+     "userId": 1,
+     "collectionId": 1,
+     "googleId": "12dn39d",
+     "lat": 50.4444,
+     "lng": -50.4444,
+     "type": "national park",
+     "continent": "North America",
+     "country": "US",
+     "regionState": "Utah",
+     "city": "",
+     "createdAt": "2024-10-20 14:25:36",
+     "updatedAt": "2024-10-28 13:29:02"
+     "visitedAt": "2024-05-25"
+   }
+  ```
+
+### Add a Location to a Collection 
+
+### Delete a Location
+Deletes an existing location.
+
+- Require Authentication: true
+- Require proper authorization: collection must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/locations
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+- Error response: Couldn't find a album with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "location couldn't be found in your saved list"
+    }
+    ```
+
+
 ## Collection
 
 ### Get all Collections owned by the Current User
@@ -464,16 +759,3 @@ Deletes an existing collection.
       "message": "collection couldn't be found"
     }
     ```
-
-## Locations
-### Get all Locations Saved by a User
-
-
-### Get all Locations for a Collection by Collection id
-
-
-### Returns the details of a collection specified by its id.
-
-
-### Add a Location to a Collection 
-
