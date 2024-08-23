@@ -262,7 +262,7 @@ user's information.
 
 
 ## Locations
-### Get all Locations Saved by a User
+### Get all Locations Saved by current User
 Returns all locations saved by the current user
 
 - Require Authentication: true
@@ -607,7 +607,7 @@ Returns all locations in a collection by collection id
     - Content-Type: application/json
   - Body:
 
- ```json 
+    ```json 
      {
        "Locations": [
          {
