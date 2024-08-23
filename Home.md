@@ -3,8 +3,7 @@ Welcome to the circa wiki!
 # Circa Application
 
 ## Database Schema
-<img width="720" alt="Circa DB" src="https://github.com/user-attachments/assets/0d785654-bb5b-48a8-8957-58ab70cf0da7">
-
+<img width="822" alt="Circa DB" src="https://github.com/user-attachments/assets/4ce7087b-1ca4-40d7-a2b1-093dbd4dbe4e">
 
 
 
@@ -287,7 +286,6 @@ Returns all locations saved by the current user
            "title": "Zion National Park",
            "userId": 1,
            "googleId": "12dn39d",
-           "collectionId": 1,
            "lat": 50.4444,
            "lng": -50.4444,
            "type": "national park",
@@ -304,7 +302,6 @@ Returns all locations saved by the current user
            "title": "Paris",
            "userId": 1,
            "googleId": "1a5n399z",
-           "collectionId": 1,
            "lat": 50.4444,
            "lng": -50.4444,
            "type": "city",
@@ -343,7 +340,6 @@ Returns all locations in a collection by collection id
            "id": 1,
            "title": "Zion National Park",
            "userId": 1,
-           "collectionId": 1,
            "googleId": "12dn39d",
            "lat": 50.4444,
            "lng": -50.4444,
@@ -361,7 +357,6 @@ Returns all locations in a collection by collection id
            "title": "Paris",
            "userId": 1,
            "googleId": "1a5n399z",
-           "collectionId": 1,
            "lat": 50.4444,
            "lng": -50.4444,
            "type": "city",
@@ -398,7 +393,6 @@ Returns details for a saved location by location id
        "id": 1,
        "title": "Zion National Park",
        "userId": 1,
-       "collectionId": 1,
        "googleId": "12dn39d",
        "lat": 50.4444,
        "lng": -50.4444,
@@ -413,7 +407,7 @@ Returns details for a saved location by location id
      }
     ```
 
-### Create a Location
+### Create a Location to user's saved locations
 Creates and returns a new location 
 
 - Require Authentication: true
@@ -428,7 +422,6 @@ Creates and returns a new location
   ```json 
    {
        "title": "Zion National Park",
-       "collectionId": 1,
        "googleId": "12dn39d",
        "lat": 50.4444,
        "lng": -50.4444,
@@ -449,7 +442,6 @@ Creates and returns a new location
      "id": 1,
      "title": "Zion National Park",
      "userId": 1,
-     "collectionId": 1,
      "googleId": "12dn39d",
      "lat": 50.4444,
      "lng": -50.4444,
@@ -464,7 +456,7 @@ Creates and returns a new location
    }
   ```
 
-### Edit a Location
+### Edit a user's saved Location
 Creates and returns a new location 
 
 - Require Authentication: true
@@ -479,7 +471,6 @@ Creates and returns a new location
   ```json 
    {
        "title": "Zion National Park",
-       "collectionId": 1,
        "googleId": "12dn39d",
        "lat": 50.4444,
        "lng": -50.4444,
@@ -500,7 +491,6 @@ Creates and returns a new location
      "id": 1,
      "title": "Zion National Park",
      "userId": 1,
-     "collectionId": 1,
      "googleId": "12dn39d",
      "lat": 50.4444,
      "lng": -50.4444,
@@ -516,6 +506,7 @@ Creates and returns a new location
   ```
 
 ### Add a Location to a Collection 
+
 
 ### Delete a Location
 Deletes an existing location.
