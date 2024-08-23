@@ -10,10 +10,11 @@
 # Profile Page
 <img width="986" alt="Screenshot 2024-08-23 at 12 21 55 AM" src="https://github.com/user-attachments/assets/1878ddd7-e599-49a6-9c88-f66c7a715b78">
 
-# History/Collection Details (Same layout for both pages)
+# History
 <img width="894" alt="Screenshot 2024-08-23 at 12 22 17 AM" src="https://github.com/user-attachments/assets/2f42abc9-c516-46a2-b4b7-5df4d5e1cde0">
 
-# Collection Details
+# Collection Details/Saved Locations (Same layout for either pages)
+<img width="894" alt="Screenshot 2024-08-23 at 12 22 17 AM" src="https://github.com/user-attachments/assets/2f42abc9-c516-46a2-b4b7-5df4d5e1cde0">
 
 # Settings (BONUS)
 
