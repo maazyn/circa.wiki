@@ -489,7 +489,7 @@ Deletes an existing location.
     ```
 
 
-## Collection
+## Collections
 
 ### Get all Collections owned by the Current User
 Returns all the collections created by the current user
