@@ -714,7 +714,6 @@ Updates and returns an existing collection
   ```
 
 ### Add a Location to a Collection 
-### Add a Location to a Collection 
 ### Delete a Location from a Collection 
 
 ### Delete a Collection
