@@ -317,60 +317,6 @@ Returns all locations saved by the current user
      }
     ```
 
-### Get all Locations for a Collection
-Returns all locations in a collection by collection id
-
-- Require Authentication: true
-- Request
-
-  - Method: GET
-  - URL: /api/collections/:collectionId/locations
-  - Body: none
-
-- Successful Response
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
- ```json 
-     {
-       "Locations": [
-         {
-           "id": 1,
-           "title": "Zion National Park",
-           "userId": 1,
-           "googleId": "12dn39d",
-           "lat": 50.4444,
-           "lng": -50.4444,
-           "type": "national park",
-           "continent": "North America",
-           "country": "US",
-           "regionState": "Utah",
-           "city": "",
-           "createdAt": "2024-10-20 14:25:36",
-           "updatedAt": "2024-10-20 14:25:36"
-           "visitedAt": "2024-05-20"
-         }, 
-         {
-           "id": 1,
-           "title": "Paris",
-           "userId": 1,
-           "googleId": "1a5n399z",
-           "lat": 50.4444,
-           "lng": -50.4444,
-           "type": "city",
-           "continent": "Europe",
-           "country": "France",
-           "regionState": "",
-           "city": "Paris",
-           "createdAt": "2024-10-20 14:25:36",
-           "updatedAt": "2024-10-20 14:25:36"
-           "visitedAt": "2024-08-20"
-         }, 
-       ]
-     }
-    ```
 
 ### Returns the details of a location
 Returns details for a saved location by location id
@@ -504,9 +450,6 @@ Creates and returns a new location
      "visitedAt": "2024-05-25"
    }
   ```
-
-### Add a Location to a Collection 
-
 
 ### Delete a Location
 Deletes an existing location.
@@ -647,6 +590,62 @@ Returns the details of a collection specified by its id.
      }
     ```
 
+
+### Get all Locations for a Collection
+Returns all locations in a collection by collection id
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/collections/:collectionId/locations
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+ ```json 
+     {
+       "Locations": [
+         {
+           "id": 1,
+           "title": "Zion National Park",
+           "userId": 1,
+           "googleId": "12dn39d",
+           "lat": 50.4444,
+           "lng": -50.4444,
+           "type": "national park",
+           "continent": "North America",
+           "country": "US",
+           "regionState": "Utah",
+           "city": "",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+           "visitedAt": "2024-05-20"
+         }, 
+         {
+           "id": 1,
+           "title": "Paris",
+           "userId": 1,
+           "googleId": "1a5n399z",
+           "lat": 50.4444,
+           "lng": -50.4444,
+           "type": "city",
+           "continent": "Europe",
+           "country": "France",
+           "regionState": "",
+           "city": "Paris",
+           "createdAt": "2024-10-20 14:25:36",
+           "updatedAt": "2024-10-20 14:25:36"
+           "visitedAt": "2024-08-20"
+         }, 
+       ]
+     }
+    ```
+
 ### Create a Collection
 Creates and returns a new collection 
 
@@ -713,6 +712,10 @@ Updates and returns an existing collection
      "updatedAt": "2024-08-20 14:25:36"
    } 
   ```
+
+### Add a Location to a Collection 
+### Add a Location to a Collection 
+### Delete a Location from a Collection 
 
 ### Delete a Collection
 Deletes an existing collection.
