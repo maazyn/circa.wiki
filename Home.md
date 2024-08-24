@@ -269,7 +269,7 @@ Returns all locations saved by the current user
 - Request
 
   - Method: GET
-  - URL: /api/collections/locations
+  - URL: /api/locations
   - Body: none
 
 - Successful Response
