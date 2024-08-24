@@ -278,7 +278,7 @@ Returns all locations saved by the current user
     - Content-Type: application/json
   - Body:
 
- ```json 
+    ```json 
      {
        "Locations": [
          {
@@ -334,7 +334,7 @@ Returns details for a saved location by location id
     - Content-Type: application/json
   - Body:
 
- ```json 
+    ```json 
      {
        "id": 1,
        "title": "Zion National Park",
