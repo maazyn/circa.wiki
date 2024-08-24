@@ -269,7 +269,7 @@ Returns all locations saved by the current user
 - Request
 
   - Method: GET
-  - URL: /api/locations
+  - URL: /api/locations/
   - Body: none
 
 - Successful Response
@@ -360,7 +360,7 @@ Creates and returns a new location
 - Request
 
   - Method: POST
-  - URL: /api/locations
+  - URL: /api/locations/
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -403,13 +403,13 @@ Creates and returns a new location
   ```
 
 ### Edit a user's saved Location
-Creates and returns a new location 
+Edits and returns the updated location 
 
 - Require Authentication: true
 - Request
 
   - Method: POST
-  - URL: /api/locations
+  - URL: /api/locations/:locationId
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -459,7 +459,7 @@ Deletes an existing location.
 - Request
 
   - Method: DELETE
-  - URL: /api/locations
+  - URL: /api/locations/:locationId
   - Body: none
 
 - Successful Response
@@ -498,7 +498,7 @@ Returns all the collections created by the current user
 - Request
 
   - Method: GET
-  - URL: /api/collections
+  - URL: /api/collections/
   - Body: none
 
 - Successful Response
@@ -598,7 +598,7 @@ Returns all locations in a collection by collection id
 - Request
 
   - Method: GET
-  - URL: /api/collections/:collectionId/locations
+  - URL: /api/collections/:collectionId/locations/
   - Body: none
 
 - Successful Response
@@ -653,7 +653,7 @@ Creates and returns a new collection
 - Request
 
   - Method: POST
-  - URL: /api/collections
+  - URL: /api/collections/
   - Headers:
     - Content-Type: application/json
   - Body:
